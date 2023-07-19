@@ -1,0 +1,1 @@
+El proyecto consiste en una aplicación web empleando el modelo MVC usando servlets, páginas .jsp y clases modelo.
